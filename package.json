@@ -1,0 +1,10 @@
+{
+  "name": "scalfaro-presentazioni",
+  "private": true,
+  "dependencies": {
+    "@marp-team/marp-cli": "^4.5.1",
+    "marked": "^15.0.12",
+    "pdf-lib": "^1.17.1",
+    "puppeteer-core": "^24.15.0"
+  }
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.playwright/
+node_modules/
+vendor/
+pacchetto-pdf.zip

@@ -1,0 +1,154 @@
+/* Documento A4 da Markdown normale (non è un deck Marp). */
+body {
+  font-family: "Segoe UI", Calibri, sans-serif;
+  color: #1a2332;
+  font-size: 11pt;
+  line-height: 1.45;
+}
+
+h1,
+h2,
+h3 {
+  color: #1e4d6b;
+  font-weight: 650;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 18pt;
+  border-bottom: 3px solid #8b1e2d;
+  padding-bottom: 0.2em;
+}
+
+h2 {
+  font-size: 14pt;
+  margin-top: 1.2em;
+  background: #1e4d6b;
+  color: #fff;
+  padding: 0.22em 0.5em;
+  break-after: avoid;
+}
+
+h3 {
+  break-after: avoid;
+}
+
+.kicker {
+  font-size: 9pt;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #4a5568;
+  font-weight: 700;
+  margin: 0 0 0.4em;
+}
+
+.callout {
+  border-left: 5px solid;
+  padding: 0.45em 0.8em 0.4em;
+  margin: 0.6em 0;
+  break-inside: avoid;
+}
+
+.callout .lbl {
+  display: block;
+  font-size: 8.5pt;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 0.2em;
+}
+
+.callout.def {
+  background: #f7efe9;
+  border-color: #8b1e2d;
+}
+.callout.def .lbl {
+  color: #8b1e2d;
+}
+
+.callout.ok {
+  background: #e6f4ec;
+  border-color: #2d6a4f;
+}
+.callout.ok .lbl {
+  color: #2d6a4f;
+}
+
+.callout.warn {
+  background: #fde8dc;
+  border-color: #9a3412;
+}
+.callout.warn .lbl {
+  color: #9a3412;
+}
+
+.callout.later {
+  background: #e4eef5;
+  border-color: #1e4d6b;
+}
+.callout.later .lbl {
+  color: #1e4d6b;
+}
+
+code {
+  font-family: Consolas, "Cascadia Code", monospace;
+  font-size: 0.92em;
+  background: #efeae0;
+  padding: 0.05em 0.28em;
+}
+
+pre {
+  background: #efeae0;
+  border-left: 4px solid #8b1e2d;
+  padding: 0.7em 0.9em;
+  white-space: pre-wrap;
+}
+
+pre code {
+  background: transparent;
+  padding: 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 0.6em 0;
+  break-inside: avoid;
+}
+
+th {
+  background: #e4eef5;
+  color: #1e4d6b;
+}
+
+pre {
+  break-inside: avoid;
+}
+
+th,
+td {
+  border: 1px solid #d8d0c4;
+  padding: 0.28em 0.45em;
+  text-align: left;
+  vertical-align: top;
+}
+
+blockquote {
+  border-left: 4px solid #1e4d6b;
+  margin-left: 0;
+  padding-left: 0.8em;
+  color: #4a5568;
+}
+
+a {
+  color: #1e4d6b;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.8em auto 1em;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
